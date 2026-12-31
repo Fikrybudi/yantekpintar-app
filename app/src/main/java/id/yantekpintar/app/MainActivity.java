@@ -14,7 +14,7 @@ import android.webkit.WebViewClient;
 
 public class MainActivity extends Activity {
 
-    private static final String HOME = "https://web.yantekpintar.my.id/";
+    private static final String HOME = "https://fidist.my.id/";
     private WebView web;
 
     @Override
